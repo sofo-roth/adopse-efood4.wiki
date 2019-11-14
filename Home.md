@@ -14,5 +14,5 @@ This page contains information about the database infrastructure and the way the
 This page consists of the research we did for each of the features that needed it.
 
 
-# [Tasks](https://docs.google.com/spreadsheets/d/1oHN086b-TUHtbWuf6Cb2GK4lY7DOT7-PRfVt7PYm-lE/edit?usp=sharing) #
-This is a google sheet that lists the tasks of the projects and who they are assigned to
+# [Project details](https://docs.google.com/spreadsheets/d/1oHN086b-TUHtbWuf6Cb2GK4lY7DOT7-PRfVt7PYm-lE/edit?usp=sharing) #
+This is a google sheet that lists the tasks of the project, the functional requirements and the business model.
