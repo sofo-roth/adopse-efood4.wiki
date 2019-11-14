@@ -1,4 +1,5 @@
 Author: George Pseirakhs
+
 Date: 2019-11-14
 Subject: Geolocation, Geocoding & distance matrix google APIs
 Description: Considering the fact that some users might want to know how far the stores are and potentially sort/filter them based on that, we need to make use of the google APIs
