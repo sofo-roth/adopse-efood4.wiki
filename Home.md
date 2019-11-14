@@ -7,8 +7,8 @@ This page contains information about the discussions we had as a team regarding 
 # [[UX|UX]] #
 This page is about user experience. It contains information about the interviews we had with users to determine the usability, findability and learnability of the project's features at a given time and more.
 
-# Data #
+# [[Data|Data]] #
 This page contains information about the database infrastructure and the way the actual data were found.
 
-# Research #
+# [[Research|Research]] #
 This page consists of the research we did for each of the features that needed it.
