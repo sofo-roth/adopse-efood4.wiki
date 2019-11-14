@@ -1,10 +1,10 @@
 Welcome to the adopse-efood4 wiki!
 
 In this project our goal is to create an e-food desktop app that implements the requested features.
-[[# Meetings #|Meetings]]
+# [[Meetings|Meetings]] #
 This page contains information about the discussions we had as a team regarding features, tasks or issues of the project.
 
-# UX #
+# [[UX|UX]] #
 This page is about user experience. It contains information about the interviews we had with users to determine the usability, findability and learnability of the project's features at a given time and more.
 
 # Data #
