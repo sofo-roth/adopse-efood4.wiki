@@ -1,6 +1,14 @@
-Date: 2019-11-01
+Date: 2019-11-05
 
-Items created: Login form, beta signup form
+Items created: Login form
+
+
+***
+
+Date: 2019-11-08
+
+Items created: Signup form
+
 
 ***
 
