@@ -5,3 +5,10 @@ Description: During this meeting we notified the team members that they should a
 Comments: Tasks and estimations need further discussion.
 
 ***
+
+Meeting #2
+Date: 2019-11-18 12:00 PM
+Participants: Sofoklis Emmanouilidis, Athina Papachristou, Giorgos Pseirakis
+Description: During this meeting we discussed whether the database schema that was created satisfies our needs. The functional requirements, business model and tasks were finalized.
+
+
