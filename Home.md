@@ -1,12 +1,14 @@
 Welcome to the adopse-efood4 wiki!
 
-In this project our goal is to create an e-food desktop app that implements the requested features. List of the requested features can be seen in:
+In this project our goal is to create an e-food desktop app that implements the requested features. 
+**List of the requested features can be seen in:**
 
 # [Functional Requirements - Project details](https://docs.google.com/spreadsheets/d/1oHN086b-TUHtbWuf6Cb2GK4lY7DOT7-PRfVt7PYm-lE/edit?usp=sharing) #
 This is a google sheet that lists the tasks of the project, the functional requirements and the business model.
 
 
-Other useful links:
+
+**Other useful links:**
 
 # [[Meetings|Meetings]] #
 This page contains information about the discussions we had as a team regarding features, tasks or issues of the project.
