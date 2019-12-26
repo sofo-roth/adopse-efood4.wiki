@@ -7,6 +7,7 @@ In this project our goal is to create an e-food desktop app that implements the 
 This is a google sheet that lists the tasks of the project, the functional requirements and the business model.
 
 
+***
 
 **Other useful links:**
 
