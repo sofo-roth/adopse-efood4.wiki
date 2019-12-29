@@ -11,6 +11,8 @@ This page lists the work packages as well as the person responsible and a brief 
 
 ***
 
+**Other useful links:**
+
 ### [[Meetings|Meetings]] ###
 This page contains information about the discussions we had as a team regarding features, tasks or issues of the project.
 
