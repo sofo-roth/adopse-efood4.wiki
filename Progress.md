@@ -29,3 +29,15 @@ Date: 2019-12-28
 Items created: Domain project: Infrastructure and DAL.
 
 ***
+
+Date: 2019-12-29
+
+Items created: class for distance calculation with google geolocation,geocoding and distancematrix APIs
+
+***
+
+Date: 2019-12-30
+
+Items created: cart class implementation
+
+***
