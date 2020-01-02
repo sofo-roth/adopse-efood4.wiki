@@ -47,7 +47,7 @@ Items created: cart class implementation
 
 ***
 
-Date: 2019-12-30
+Date: 2020-01-02
 
 Items created: added configuration manager, interfaces for the services, shop form repository
 
