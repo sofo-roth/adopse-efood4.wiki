@@ -53,3 +53,10 @@ Items created: added configuration manager, interfaces for the services, shop fo
 
 
 ***
+
+Date: 2020-01-03
+
+Items created: shop rating form
+
+
+***
