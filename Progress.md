@@ -60,3 +60,10 @@ Items created: shop rating form
 
 
 ***
+
+Date: 2020-01-10
+
+Items created: shop main form
+
+
+***
