@@ -1,4 +1,4 @@
-[ER diagram](https://github.com/sofo-roth/adopse-efood4/blob/master/efood-database-ER.png)
+[ER diagram](https://github.com/sofo-roth/adopse-efood4/blob/master/ER.PNG)
 
 [Database creation scripts](https://github.com/sofo-roth/adopse-efood4/blob/master/e-egafes.sql)
 
