@@ -26,6 +26,7 @@ Synopsis: Food stores and user orders
 Package Workload: 22 hours
 
 
+
 ## Work Package 3
 
 Leader: Giorgos Pseirakis
@@ -36,7 +37,7 @@ Collaborators: Ilias Andreadis, Athina Papachristou
 
 Synopsis: Data access layer, Infrastructure and helper classes, google APIs, account implementation.
 
-Package Workload: 19 hours
+Package Workload: 20 hours
 
 
 ## Work Package 4
@@ -52,7 +53,7 @@ Synopsis: Store ratings, store order information, user cart, payments.
 Package Workload: 14 hours
 
 
-## Work Package 4
+## Work Package 5
 
 Leader: Stauros Koulas
 
