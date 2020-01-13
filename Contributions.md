@@ -4,7 +4,7 @@ Items and projects associated:
 
                    e-fages project: LoginForm, SignUpForm, PasswordRecoveryForm, ResetPasswordForm
                    ShopResults project: UserInfoUpdate
-                   >database creation.
+                   >database creation and creation scripts.
 
 **Ilias Andreadis**
 
@@ -22,7 +22,7 @@ Items and projects associated:
                    All projects: App.config changes for the ConfigurationManager.
                    >ER diagram(old)
                    >wiki pages & functional requirements
-                   >efooddata.sql
+                   >efooddata.sql - small amount of data to insert and test the app
 
 
 **Athina Papachristou**
@@ -33,7 +33,7 @@ Items and projects associated:
                    RateShop project: MainWindow, Rating
                    payment project: cart, Form2, TroposPliromis
                    >ER diagram
-                   >database creation
+                   >database creation and creation scripts.
                    >power point presentation 
 
 
