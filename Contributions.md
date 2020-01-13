@@ -11,7 +11,7 @@ Items and projects associated:
 
 Items and projects associated: 
 
-    ShopResults project: MainForm, ShopSearchForm, ShopPageForm, UserOrders, UserOrderDetails.
+  ShopResults project: MainForm, ShopSearchForm, ShopPageForm, UserOrders, UserOrderDetails.
 
 
 **Giorgos Pseirakis**
