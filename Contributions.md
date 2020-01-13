@@ -2,7 +2,7 @@
 
 Items and projects associated: 
 
-                   * e-fages project: LoginForm, SignUpForm, PasswordRecoveryForm, ResetPasswordForm
+*                    e-fages project: LoginForm, SignUpForm, PasswordRecoveryForm, ResetPasswordForm
 *                    ShopResults project: UserInfoUpdate
 *                    >database creation and creation scripts.
 
