@@ -1,5 +1,5 @@
-**Sofoklis Emmanouilidis**
-
+****
+### [Sofoklis Emmanouilidis](https://github.com/sofo-roth)
 Items and projects associated: 
 
       e-fages project: LoginForm, SignUpForm, PasswordRecoveryForm, ResetPasswordForm
@@ -7,14 +7,18 @@ Items and projects associated:
       >database creation and creation scripts.
 
 
-**Ilias Andreadis**
+***
+
+### [Ilias Andreadis](https://github.com/mittokun)
 
 Items and projects associated: 
 
   ShopResults project: MainForm, ShopSearchForm, ShopPageForm, UserOrders, UserOrderDetails.
 
 
-**Giorgos Pseirakis**
+***
+
+### [Giorgos Pseirakis](https://github.com/Ankanogradiel)
 
 Items and projects associated: 
 
@@ -25,7 +29,9 @@ Items and projects associated:
       >ER diagram(old) & efooddata.sql - small amount of data to insert and test the app
 
 
-**Athina Papachristou**
+***
+
+### [Athina Papachristou](https://github.com/athina-pap)
 
 Items and projects associated: 
 
@@ -37,7 +43,9 @@ Items and projects associated:
       >power point presentation 
 
 
-**Stauros Koulas**
+***
+
+### [Stauros Koulas](https://github.com/koulsman)
 
 Items and projects associated: 
 
