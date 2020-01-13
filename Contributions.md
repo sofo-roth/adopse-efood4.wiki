@@ -2,43 +2,43 @@
 
 Items and projects associated: 
 
-                   e-fages project: LoginForm, SignUpForm, PasswordRecoveryForm, ResetPasswordForm
-                   ShopResults project: UserInfoUpdate
-                   >database creation and creation scripts.
+      e-fages project: LoginForm, SignUpForm, PasswordRecoveryForm, ResetPasswordForm
+      ShopResults project: UserInfoUpdate
+      >database creation and creation scripts.
 
 
 **Ilias Andreadis**
 
 Items and projects associated: 
 
-                   ShopResults project: MainForm, ShopSearchForm, ShopPageForm, UserOrders, UserOrderDetails.
+      ShopResults project: MainForm, ShopSearchForm, ShopPageForm, UserOrders, UserOrderDetails.
 
 
 **Giorgos Pseirakis**
 
 Items and projects associated: 
 
-                   Domain project: All classes and interfaces.
-                   ShopResults project: ListViewExtended.cs
-                   All projects: App.config changes for the ConfigurationManager.
-                   >wiki pages & functional requirements
-                   >ER diagram(old) & efooddata.sql - small amount of data to insert and test the app
+      Domain project: All classes and interfaces.
+      ShopResults project: ListViewExtended.cs
+      All projects: App.config changes for the ConfigurationManager.
+      >wiki pages & functional requirements
+      >ER diagram(old) & efooddata.sql - small amount of data to insert and test the app
 
 
 **Athina Papachristou**
 
 Items and projects associated: 
 
-                   e-fages project: LoginForm, SignUpForm
-                   RateShop project: MainWindow, Rating
-                   payment project: cart, Form2, TroposPliromis
-                   >ER diagram
-                   >database creation and creation scripts.
-                   >power point presentation 
+      e-fages project: LoginForm, SignUpForm
+      RateShop project: MainWindow, Rating
+      payment project: cart, Form2, TroposPliromis
+      >ER diagram
+      >database creation and creation scripts.
+      >power point presentation 
 
 
 **Stauros Koulas**
 
 Items and projects associated: 
 
-                   >shop, fooditems and ingredients insertion scripts.
+      >shop, fooditems and ingredients insertion scripts.
