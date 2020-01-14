@@ -2,9 +2,9 @@
 ### [Sofoklis Emmanouilidis](https://github.com/sofo-roth)
 Items and projects associated: 
 
-      e-fages project: LoginForm, SignUpForm, PasswordRecoveryForm, ResetPasswordForm
-      ShopResults project: UserInfoUpdate
-      >database creation and creation scripts
+     e-fages project: LoginForm, SignUpForm, PasswordRecoveryForm, ResetPasswordForm
+     ShopResults project: UserInfoUpdate
+     >database creation and creation scripts
 
 
 ***
