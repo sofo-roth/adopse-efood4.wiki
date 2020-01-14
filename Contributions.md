@@ -4,7 +4,7 @@ Items and projects associated:
 
       e-fages project: LoginForm, SignUpForm, PasswordRecoveryForm, ResetPasswordForm
       ShopResults project: UserInfoUpdate
-      >database creation and creation scripts.
+      >database creation and creation scripts
 
 
 ***
@@ -13,7 +13,7 @@ Items and projects associated:
 
 Items and projects associated: 
 
-  ShopResults project: MainForm, ShopSearchForm, ShopPageForm, UserOrders, UserOrderDetails.
+  ShopResults project: MainForm, ShopSearchForm, ShopPageForm, UserOrders, UserOrderDetails
 
 
 ***
@@ -22,9 +22,9 @@ Items and projects associated:
 
 Items and projects associated: 
 
-      Domain project: All classes and interfaces.
+      Domain project: All classes and interfaces
       ShopResults project: ListViewExtended.cs
-      All projects: App.config changes for the ConfigurationManager.
+      All projects: projects' unification and App.config changes for the ConfigurationManager
       >wiki pages & functional requirements
       >ER diagram(old) & efooddata.sql - small amount of data to insert and test the app
 
@@ -39,7 +39,7 @@ Items and projects associated:
       RateShop project: MainWindow, Rating
       payment project: cart, Form2, TroposPliromis
       >ER diagram
-      >database creation and creation scripts.
+      >database creation and creation scripts
       >power point presentation 
 
 
@@ -49,4 +49,4 @@ Items and projects associated:
 
 Items and projects associated: 
 
-      >shop, fooditems and ingredients insertion scripts.
+      >shop, fooditems and ingredients insertion scripts
